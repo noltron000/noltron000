@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 <img src='https://i.imgur.com/VRsT9Vb.png' style='width: 100%' />
 
 # Hello, World!
